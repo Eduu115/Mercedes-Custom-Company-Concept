@@ -1,7 +1,7 @@
 # Ths is a fan-made web 
 This web is a web made by student for practicing and do not collect any information from the final user.
 
-contact information = serranotrenado.e@gmail.com (mail)
+contact information = contacto@gubiadigital.es (mail)
 
 Copyright © 2024. Todos los derechos reservados.
 Este contenido está protegido por las leyes de propiedad intelectual y tratados internacionales. Queda estrictamente 
